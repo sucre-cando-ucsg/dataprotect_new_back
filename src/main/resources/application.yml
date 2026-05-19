@@ -1,0 +1,14 @@
+app:
+  auth:
+    jwt:
+      # minimum 32 bytes for HS256
+      secret: ${APP_AUTH_JWT_SECRET:${random.uuid}${random.uuid}}
+      expiration-seconds: ${APP_AUTH_JWT_EXPIRATION_SECONDS:3600}
+    local-user:
+      username: ${APP_AUTH_LOCAL_USERNAME:admin}
+      # default is bcrypt hash for password: admin123
+      password-hash: ${APP_AUTH_LOCAL_PASSWORD_HASH:$2a$12$VZt2o5q8E80DzxjM8YGof.6q3EQkk3yZ/HriqKMY1lYze4rNOJHY2}
+
+spring:
+  application:
+    name: dataprotect-new-back
