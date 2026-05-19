@@ -19,6 +19,8 @@ Spring Boot backend using **hexagonal architecture** with:
 mvn spring-boot:run
 ```
 
+For stable token validation across restarts, set `APP_AUTH_JWT_SECRET` to a strong random value.
+
 Login endpoint:
 
 ```bash
